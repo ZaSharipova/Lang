@@ -1,4 +1,5 @@
 add_executable(unit_tests
+    ir_use_test.cpp
     lexer_test.cpp
     parser_test.cpp
 )
