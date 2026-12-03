@@ -21,8 +21,14 @@ set(TEST_DIR ${CMAKE_CURRENT_SOURCE_DIR}/tests)
 
 set(FRONT_DIR ${SRC_DIR}/front_end)
 set(INTERPRETER_DIR ${SRC_DIR}/interpreter)
+set(LLVM_DIR ${SRC_DIR}/llvm)
 
-include_directories(${INCLUDE_DIR} ${INCLUDE_DIR}/front_end ${INCLUDE_DIR}/interpreter)
+include_directories(
+  ${INCLUDE_DIR} 
+  ${INCLUDE_DIR}/front_end 
+  ${INCLUDE_DIR}/interpreter 
+  ${INCLUDE_DIR}/llvm
+)
 
 add_subdirectory(tests)
 
