@@ -1,1 +1,22 @@
+# Build directories
 build/
+
+# Compiled files
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+*.gch
+*.out
+
+# Debug
+*.log
+*.tmp
+
+# IDE
+.vscode/
+AGENTS.md
+TASK.md
